@@ -1,0 +1,25 @@
+{
+ "variant": "ft_effb0_aug",
+ "seed": 0,
+ "protocol": "session",
+ "classes": [
+  "underripe",
+  "ripe",
+  "overripe"
+ ],
+ "hp": {
+  "epochs": 15,
+  "batch": 16,
+  "lr_head": 0.001,
+  "lr_backbone": 0.0001,
+  "wd": 0.0001,
+  "label_smoothing": 0.1
+ },
+ "metrics": {
+  "acc": 0.5135135135135135,
+  "macro_f1": 0.3934294871794872,
+  "off_by_1": 0.47297297297297297,
+  "severe": 0.013513513513513514
+ },
+ "seconds": 246.8208041191101
+}

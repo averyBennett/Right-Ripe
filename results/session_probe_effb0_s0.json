@@ -1,0 +1,25 @@
+{
+ "variant": "probe_effb0",
+ "seed": 0,
+ "protocol": "session",
+ "classes": [
+  "underripe",
+  "ripe",
+  "overripe"
+ ],
+ "hp": {
+  "epochs": 15,
+  "batch": 16,
+  "lr_head": 0.001,
+  "lr_backbone": 0.0001,
+  "wd": 0.0001,
+  "label_smoothing": 0.1
+ },
+ "metrics": {
+  "acc": 0.43243243243243246,
+  "macro_f1": 0.33462033462033464,
+  "off_by_1": 0.5675675675675675,
+  "severe": 0.0
+ },
+ "seconds": 2.5399386882781982
+}
